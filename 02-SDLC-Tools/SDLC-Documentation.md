@@ -47,3 +47,46 @@ The Library Management System is a software application designed to help librari
 - Visual Studio Code: Code editing.
 - Git and GitHub: Version control and collaboration.
 - ESLint: JavaScript code quality checking.
+## Code Editors and Linters
+
+### Introduction to Code Editors
+
+Visual Studio Code (VS Code) was used as the code editor for this project.
+
+Its important features include:
+
+- **Syntax Highlighting:** Makes code easier to read by displaying different colors for keywords and values.
+- **Auto-completion:** Suggests code while typing, helping developers write code faster.
+- **Extensions:** Adds extra functionality such as linting, debugging, and Git integration.
+
+VS Code helps developers write, organize, and maintain code efficiently.
+### Setting Up Linters
+
+A linter is a tool that analyzes source code to identify errors, potential bugs, and style problems.
+
+Examples of linters include:
+
+- ESLint for JavaScript.
+- Pylint for Python.
+- Checkstyle for Java.
+
+### Why Linters Are Important
+
+- Help identify coding mistakes.
+- Encourage consistent coding styles.
+- Improve code readability.
+- Make code easier to maintain.
+### Practical ESLint Exercise
+
+ESLint was installed and configured in the project to analyze JavaScript code.
+
+The exercise involved:
+
+1. Creating a JavaScript file containing poorly formatted code.
+2. Running ESLint to identify potential problems.
+3. Configuring ESLint to recognize the `console` global.
+4. Using the `--fix` command to check for automatic corrections.
+5. Refactoring the code manually to improve readability.
+6. Running ESLint again to verify that no errors remained.
+
+**Result:** ESLint successfully analyzed the JavaScript file, and the final cleaned-up code passed the configured checks.
