@@ -57,3 +57,26 @@ The project uses the following workflow:
 During the Sprint Review, the team demonstrates completed work and collects feedback.
 
 During the Sprint Retrospective, the team discusses what went well, what needs improvement, and how to improve the next sprint.
+## Task Estimation
+
+The team estimated the effort required for each sub-task using story points.
+
+| Sub-task | Estimated Points |
+|---|---:|
+| Design the book catalog | 2 |
+| Implement adding new books | 3 |
+| Implement updating and removing books | 5 |
+| Design the registration form | 2 |
+| Implement registration validation | 3 |
+| Save registered user information | 3 |
+| Design the login form | 2 |
+| Implement login authentication | 5 |
+| Handle login errors and feedback | 2 |
+
+**Estimation Scale:**
+- 1 point – Very easy
+- 2 points – Easy
+- 3 points – Moderate
+- 5 points – Difficult
+
+These estimates represent the expected effort, not actual working hours.
