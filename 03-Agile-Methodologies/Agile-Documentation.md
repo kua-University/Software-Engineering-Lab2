@@ -63,15 +63,13 @@ The team estimated the effort required for each sub-task using story points.
 
 | Sub-task | Estimated Points |
 |---|---:|
-| Design the book catalog | 2 |
-| Implement adding new books | 3 |
-| Implement updating and removing books | 5 |
-| Design the registration form | 2 |
-| Implement registration validation | 3 |
-| Save registered user information | 3 |
-| Design the login form | 2 |
+| Design the user registration form | 2 |
+| Implement account registration | 3 |
 | Implement login authentication | 5 |
-| Handle login errors and feedback | 2 |
+| Design the product listing page | 3 |
+| Implement product search | 3 |
+| Implement adding products to the cart | 5 |
+| Implement order placement and confirmation | 5 |
 
 **Estimation Scale:**
 - 1 point – Very easy
@@ -82,37 +80,26 @@ The team estimated the effort required for each sub-task using story points.
 These estimates represent the expected effort, not actual working hours.
 ## Task Assignment
 
-The development team will divide the selected sprint tasks according to their responsibilities and availability.
+The development team will divide the selected sprint tasks according to their responsibilities.
 
-Each team member will be responsible for completing their assigned tasks and reporting progress during Daily Stand-up meetings.
+| Team Member | Assigned Tasks |
+|---|---|
+| Product Owner | Prioritize user stories and clarify requirements. |
+| Scrum Master | Coordinate sprint activities and monitor progress. |
+| Developer 1 | Implement user registration and login. |
+| Developer 2 | Implement product browsing and search. |
+| Developer 3 | Implement shopping cart and order placement. |
 
-Tasks will be assigned to team members during Sprint Planning.
+Each team member will report progress during Daily Stand-up meetings. Tasks will be tracked using the GitHub Project board.
 ## Sprint Review
 
-During the Sprint Review, the team will present the work planned for the sprint.
+During the Sprint Review, the team will demonstrate the completed work and compare it with the sprint goals.
 
 The review will include:
-- The prioritized user stories.
-- The smaller tasks created for each user story.
-- The estimated effort for each task.
-- The GitHub Project board showing sprint progress.
+- Demonstration of completed user stories.
+- Presentation of implemented features.
+- Review of task estimates and assignments.
+- Inspection of the GitHub Project board showing sprint progress.
+- Collection of feedback from stakeholders.
 
-The team will collect feedback and identify any improvements needed.
-## Sprint Retrospective
-
-The team will reflect on the sprint process to identify what went well and what can be improved.
-
-**What went well:**
-- User stories were prioritized.
-- Tasks were divided into smaller sub-issues.
-- Effort estimates were documented.
-
-**What could be improved:**
-- Task assignments should be clearer.
-- Team communication should be more consistent.
-- Progress should be updated regularly.
-
-**Action items:**
-- Improve communication during Daily Stand-up meetings.
-- Assign clear responsibilities to team members.
-- Update the project board as work progresses.
+The feedback will be used to identify improvements and update the product backlog for future sprints.
