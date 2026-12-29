@@ -1,50 +1,39 @@
+
 <mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="hqB5tvXQqDc7Nvfu7W1s">
-    <mxGraphModel dx="1082" dy="1040" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" page="1" pageWidth="850" pageHeight="1100">
       <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;code&gt;Book&lt;/code&gt;" vertex="1">
-          <mxGeometry height="215" width="246" x="84" y="-122" as="geometry" />
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="task" value="&lt;b&gt;Task&lt;/b&gt;" style="swimlane;html=1;startSize=30;horizontal=1;rounded=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="330" y="120" width="230" height="170" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-2" parent="S7ty0CPs9aQz7MMXiTre-1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;- bookId: int&lt;br/&gt;- title: String&lt;br/&gt;- author: String&lt;br/&gt;- available: boolean&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="93" width="246" y="29" as="geometry" />
+
+        <mxCell id="task_attr" value="- id: int&lt;br&gt;- description: String&lt;br&gt;- isCompleted: boolean" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="task">
+          <mxGeometry y="35" width="230" height="75" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-3" parent="S7ty0CPs9aQz7MMXiTre-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ borrowBook(): void&lt;br/&gt;+ returnBook(): void&lt;br/&gt;+ checkAvailability(): boolean&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="93" width="246" y="122" as="geometry" />
+
+        <mxCell id="task_method" value="+ markComplete(): void" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="task">
+          <mxGeometry y="110" width="230" height="60" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-4" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;code&gt;Member&lt;/code&gt;" vertex="1">
-          <mxGeometry height="196" width="166" x="-40" y="168" as="geometry" />
+
+        <mxCell id="user" value="&lt;b&gt;User&lt;/b&gt;" style="swimlane;html=1;startSize=30;horizontal=1;rounded=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="330" y="430" width="230" height="190" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-5" parent="S7ty0CPs9aQz7MMXiTre-4" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;- memberId: int&lt;br/&gt;- name: String&lt;br/&gt;- email: String&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="87" width="166" y="29" as="geometry" />
+
+        <mxCell id="user_attr" value="- id: int&lt;br&gt;- name: String&lt;br&gt;- email: String" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="user">
+          <mxGeometry y="35" width="230" height="75" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-6" parent="S7ty0CPs9aQz7MMXiTre-4" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ searchBook(): void&lt;br/&gt;+ borrowBook(): void&lt;br/&gt;+ returnBook(): void&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="80" width="166" y="116" as="geometry" />
+
+        <mxCell id="user_method" value="+ addTask(): void&lt;br&gt;+ removeTask(): void" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" vertex="1" parent="user">
+          <mxGeometry y="110" width="230" height="80" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-7" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="&lt;code&gt;Librarian&lt;/code&gt;" vertex="1">
-          <mxGeometry height="185" width="182" x="230" y="173.5" as="geometry" />
+
+        <mxCell id="relationship" value="1        0..*" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeWidth=1.5;" edge="1" parent="1" source="user" target="task">
+          <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-8" parent="S7ty0CPs9aQz7MMXiTre-7" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;- librarianId: int&lt;br/&gt;- name: String&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="64" width="182" y="29" as="geometry" />
-        </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-9" parent="S7ty0CPs9aQz7MMXiTre-7" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ addBook(): void&lt;br/&gt;+ updateBook(): void&lt;br/&gt;+ removeBook(): void&lt;/code&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="92" width="182" y="93" as="geometry" />
-        </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-10" edge="1" parent="1" source="S7ty0CPs9aQz7MMXiTre-4" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="S7ty0CPs9aQz7MMXiTre-3" value="">
-          <mxGeometry relative="1" width="120" as="geometry">
-            <Array as="points" />
-            <mxPoint x="140" y="200" as="sourcePoint" />
-            <mxPoint x="260" y="200" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="S7ty0CPs9aQz7MMXiTre-11" edge="1" parent="1" source="S7ty0CPs9aQz7MMXiTre-7" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="S7ty0CPs9aQz7MMXiTre-3" value="">
-          <mxGeometry relative="1" width="120" as="geometry">
-            <Array as="points" />
-            <mxPoint x="201.53483992467045" y="132" as="sourcePoint" />
-            <mxPoint x="181" y="244.8" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
+
       </root>
     </mxGraphModel>
   </diagram>

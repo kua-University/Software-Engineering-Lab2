@@ -1,33 +1,37 @@
-# Library Management System
+
+# To-Do List Application
 
 ## 1. Project Overview
 
-The Library Management System is a software application designed to help librarians manage books, members, borrowing, and returning activities efficiently.
+The To-Do List Application is a software application designed to help users organize, manage, and track their daily tasks efficiently.
 
 ## 2. SDLC Phases
 
-1. **Planning:** Identify the project objectives, scope, resources, and schedule.
+1. **Planning:** Identify project objectives, scope, resources, and schedule.
 2. **Requirements Analysis:** Gather functional and non-functional requirements.
-3. **System Design:** Design the system architecture, database, and UML diagrams.
-4. **Implementation:** Write the program code using suitable programming tools.
-5. **Testing:** Test the system to identify and correct errors.
-6. **Deployment:** Install and make the system available to users.
-7. **Maintenance:** Update the system and fix problems after deployment.
+3. **System Design:** Design the system architecture and UML diagrams.
+4. **Implementation:** Develop the application using suitable programming tools.
+5. **Testing:** Test the application to identify and correct errors.
+6. **Deployment:** Make the application available to users.
+7. **Maintenance:** Update the application and fix problems after deployment.
 
 ## 3. Project Requirements
 
 ### Functional Requirements
-- The librarian can add, update, and remove books.
-- Members can search for books.
-- Members can borrow available books.
-- Members can return borrowed books.
-- The system records borrowing and returning activities.
+
+- Users can add new tasks.
+- Users can edit existing tasks.
+- Users can delete tasks.
+- Users can mark tasks as completed.
+- Users can view their task lists.
 
 ### Non-Functional Requirements
-- The system should be easy to use.
-- The system should protect member information.
-- The system should respond quickly to user requests.
-- The system should maintain accurate book records.
+
+- The application should be easy to use.
+- The application should respond quickly.
+- User information should be protected.
+- Task information should be stored accurately.
+- The application should be reliable.
 
 ## 4. Project Plan
 
@@ -35,19 +39,20 @@ The Library Management System is a software application designed to help librari
 |---|---|
 | Planning | Define objectives and project scope |
 | Analysis | Gather system requirements |
-| Design | Create UML diagrams and database design |
-| Implementation | Develop system features |
+| Design | Create UML diagrams and system design |
+| Implementation | Develop application features |
 | Testing | Identify and fix errors |
-| Deployment | Make the system available |
-| Maintenance | Maintain and improve the system |
+| Deployment | Make the application available |
+| Maintenance | Maintain and improve the application |
 
 ## 5. Development Tools
 
-- Lucidchart: UML diagrams.
-- Visual Studio Code: Code editing.
-- Git and GitHub: Version control and collaboration.
-- ESLint: JavaScript code quality checking.
-## Code Editors and Linters
+- **Draw.io:** Creating UML diagrams.
+- **Visual Studio Code:** Code editing.
+- **Git and GitHub:** Version control and collaboration.
+- **ESLint:** JavaScript code quality checking.
+
+## 6. Code Editors and Linters
 
 ### Introduction to Code Editors
 
@@ -60,6 +65,7 @@ Its important features include:
 - **Extensions:** Adds extra functionality such as linting, debugging, and Git integration.
 
 VS Code helps developers write, organize, and maintain code efficiently.
+
 ### Setting Up Linters
 
 A linter is a tool that analyzes source code to identify errors, potential bugs, and style problems.
@@ -76,6 +82,7 @@ Examples of linters include:
 - Encourage consistent coding styles.
 - Improve code readability.
 - Make code easier to maintain.
+
 ### Practical ESLint Exercise
 
 ESLint was installed and configured in the project to analyze JavaScript code.
