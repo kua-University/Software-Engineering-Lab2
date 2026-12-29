@@ -87,3 +87,32 @@ The development team will divide the selected sprint tasks according to their re
 Each team member will be responsible for completing their assigned tasks and reporting progress during Daily Stand-up meetings.
 
 Tasks will be assigned to team members during Sprint Planning.
+## Sprint Review
+
+During the Sprint Review, the team will present the work planned for the sprint.
+
+The review will include:
+- The prioritized user stories.
+- The smaller tasks created for each user story.
+- The estimated effort for each task.
+- The GitHub Project board showing sprint progress.
+
+The team will collect feedback and identify any improvements needed.
+## Sprint Retrospective
+
+The team will reflect on the sprint process to identify what went well and what can be improved.
+
+**What went well:**
+- User stories were prioritized.
+- Tasks were divided into smaller sub-issues.
+- Effort estimates were documented.
+
+**What could be improved:**
+- Task assignments should be clearer.
+- Team communication should be more consistent.
+- Progress should be updated regularly.
+
+**Action items:**
+- Improve communication during Daily Stand-up meetings.
+- Assign clear responsibilities to team members.
+- Update the project board as work progresses.
