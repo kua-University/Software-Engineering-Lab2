@@ -80,3 +80,10 @@ The team estimated the effort required for each sub-task using story points.
 - 5 points – Difficult
 
 These estimates represent the expected effort, not actual working hours.
+## Task Assignment
+
+The development team will divide the selected sprint tasks according to their responsibilities and availability.
+
+Each team member will be responsible for completing their assigned tasks and reporting progress during Daily Stand-up meetings.
+
+Tasks will be assigned to team members during Sprint Planning.
